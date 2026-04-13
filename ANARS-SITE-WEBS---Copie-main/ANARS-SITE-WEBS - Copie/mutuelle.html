@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mutuelle de Santé - ANARS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <style>
+        body { background-color: #f8f9fa; font-family: 'Inter', sans-serif; }
+        .hero-mutuelle {
+            background: linear-gradient(rgba(13, 110, 253, 0.8), rgba(13, 110, 253, 0.8)), url('sante.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 60px 0;
+        }
+        .feature-icon {
+            font-size: 2.5rem;
+            color: #0d6efd;
+            margin-bottom: 1rem;
+        }
+        .admin-card {
+            border-left: 5px solid #0d6efd;
+            background-color: #fff;
+        }
+        .benefit-card {
+            transition: transform 0.3s;
+            border: none;
+        }
+        .benefit-card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-primary" href="#">
+        <i class="bi bi-telephone-outbound-fill me-2"></i>ANARS
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+
+          <li class="nav-item"><a class="nav-link active" href="Accueil.html">Accueil</a></li>
+
+          <li class="nav-item"><a class="nav-link" href="apropos.html">À propos</a></li>
+
+          <li class="nav-item"><a class="nav-link" href="actualite.html">Actualités</a></li>
+
+          <li class="nav-item"><a class="nav-link" href="document.html">Documents</a></li>
+
+          <li class="nav-item"><a class="nav-link" href="calendrier.html">Calendrier</a></li>
+
+          <li class="nav-item"><a class="nav-link" href="pelerinage.html">Pèlerinage</a></li>
+
+          <li class="nav-item"><a class="nav-link" href="communiquer.html">Communiquer</a></li>
+           <li class="nav-item ms-lg-3"></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+            <a class="btn btn-outline-primary" href="conexion.html"><i class="bi bi-person-circle me-1"></i> Se connecter</a>
+
+          </li>
+        </ul>    
+      </div>
+    </div>
+  </nav>
+
+
+    <header class="hero-mutuelle text-center shadow">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Ma Santé, Ma Mutuelle</h1>
+            <p class="lead">Une couverture solidaire adaptée aux besoins des retraités du Sénégal.</p>
+        </div>
+    </header>
+
+    <main class="container py-5">
+        
+        <section class="row mb-5 text-center">
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 p-4 benefit-card shadow-sm">
+                    <i class="bi bi-hospital feature-icon"></i>
+                    <h3 class="h5 fw-bold">Prise en charge</h3>
+                    <p class="text-muted small">Couverture des frais d'hospitalisation et de consultation jusqu'à 80% dans notre réseau agréé.</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 p-4 benefit-card shadow-sm">
+                    <i class="bi bi-capsule feature-icon"></i>
+                    <h3 class="h5 fw-bold">Pharmacie</h3>
+                    <p class="text-muted small">Réductions importantes sur les médicaments essentiels sous présentation de la carte de mutuelle.</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 p-4 benefit-card shadow-sm">
+                    <i class="bi bi-people feature-icon"></i>
+                    <h3 class="h5 fw-bold">Solidarité</h3>
+                    <p class="text-muted small">Un fonds d'entraide pour les cas sociaux les plus critiques et les soins spécialisés.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="row g-5">
+            <div class="col-lg-8">
+                <h2 class="fw-bold mb-4"><i class="bi bi-gear-fill me-2 text-primary"></i>Administration de la Mutuelle</h2>
+                
+                <div class="admin-card p-4 shadow-sm mb-4">
+                    <h4 class="fw-bold text-primary">Comment adhérer ?</h4>
+                    <p>L'adhésion est ouverte à tous les membres de l'ANARS . Les pièces requises sont :</p>
+                    <ul class="list-group list-group-flush mb-3">
+                        <li class="list-group-item bg-transparent"><i class="bi bi-check2-circle me-2 text-success"></i> Copie de la carte de membre ANARS</li>
+                        <li class="list-group-item bg-transparent"><i class="bi bi-check2-circle me-2 text-success"></i> 2 photos d'identité récentes</li>
+                        <li class="list-group-item bg-transparent"><i class="bi bi-check2-circle me-2 text-success"></i> Formulaire d'engagement signé</li>
+                    </ul>
+                </div>
+
+                <div class="admin-card p-4 shadow-sm mb-4">
+                    <h4 class="fw-bold text-primary">Le Conseil d'Administration</h4>
+                    <p>La mutuelle est gérée par un comité restreint issu du bureau de l'ANARS :</p>
+                    <table class="table table-sm">
+                        <thead>
+                            <tr>
+                                <th>Poste</th>
+                                <th>Responsable</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Président Commission Santé</td>
+                                <td>PRENOM NOM</td>
+                            </tr>
+                            <tr>
+                                <td>Gérant Administratif</td>
+                                <td>PRENOM NOM</td>
+                            </tr>
+                            <tr>
+                                <td>Trésorière Santé</td>
+                                <td>PRENOM NOM</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="card bg-dark text-white p-4 rounded-3 shadow">
+                    <h4 class="fw-bold mb-3">Chiffres Clés</h4>
+                    <div class="mb-3 border-bottom border-secondary pb-2">
+                        <span class="h2 d-block mb-0">80%</span>
+                        <small class="text-secondary">Taux de remboursement moyen</small>
+                    </div>
+                    <div class="mb-3 border-bottom border-secondary pb-2">
+                        <span class="h2 d-block mb-0">48h</span>
+                        <small class="text-secondary">Délai de traitement des dossiers</small>
+                    </div>
+                    <div class="mt-4">
+                        <h5 class="h6 text-uppercase fw-bold text-primary">Permanence Santé</h5>
+                        <p class="small mb-1"><i class="bi bi-clock me-2"></i> Lundi au Vendredi : 09h - 17h</p>
+                        <p class="small"><i class="bi bi-telephone me-2"></i> +221 33 822 XX XX</p>
+                    </div>
+                    <button class="btn btn-outline-light w-100 mt-3">Télécharger le règlement</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-1">© 2026 ANARS - Mutuelle de Santé des Retraités</p>
+            <small class="text-secondary">La solidarité au service de votre bien-être.</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
